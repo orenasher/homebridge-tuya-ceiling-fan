@@ -1,5 +1,14 @@
 # Changelog · מה חדש
 
+## 0.2.9
+
+- 🛡️ **Homebridge keeps running after a bad answer from a fan** – an answer with a wrong checksum is now written to the log, the connection is closed and the plugin connects again. Before, it could stop Homebridge.
+- 🔑 **A mistake in the settings no longer removes a fan** – with a wrong key, the fan stays in the Home app with its room and automations until you correct it.
+- 📡 **A new IP address is found without a restart** – when a fan loses its connection, the plugin looks for it on the network again.
+- 🛡️ **Homebridge ממשיך לעבוד אחרי תשובה פגומה מהמאוורר** – תשובה עם סיכום ביקורת שגוי נרשמת עכשיו בלוג, החיבור נסגר והפלאגין מתחבר מחדש. קודם זה היה יכול לעצור את Homebridge.
+- 🔑 **טעות בהגדרות כבר לא מוחקת מאוורר** – עם מפתח שגוי, המאוורר נשאר באפליקציית הבית עם החדר והאוטומציות שלו עד שמתקנים.
+- 📡 **כתובת IP חדשה נמצאת בלי הפעלה מחדש** – כשמאוורר מאבד חיבור, הפלאגין מחפש אותו שוב ברשת.
+
 ## 0.2.8
 
 - 📢 **A new look for the community links** – a fresh banner at the top of the settings screen and in the guide, led by the **Apple Home Israel WhatsApp channel** (new plugins and updates are posted there first), plus the WhatsApp community, the Facebook group and page, and Telegram. Nothing changes in how the plugin works.

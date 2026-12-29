@@ -130,6 +130,8 @@ Other advanced options: `directionForward` and `directionReverse`, `speedAsStrin
 ## Notes
 
 - Apple Home may keep old slider settings. If you changed `maxSpeed` and the slider looks wrong, remove the accessory in Homebridge UI (Settings, Remove Single Cached Accessory) and restart.
+- If the router gives the fan a new IP address, the plugin finds it again by itself, usually within a minute or two and without a restart. If you set `ip` yourself, that address is always used, so reserve it in your router.
+- A mistake in a fan's settings (such as a wrong key) does not remove the fan from the Home app. The Homebridge log says what to correct.
 - If the fan is offline, controls in the Home app show No Response.
 - If you used another Tuya plugin for the same fan, remove it from that plugin first, otherwise the fan appears twice.
 
